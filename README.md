@@ -1,4 +1,4 @@
-[![源头活水 · 系统解剖学 · 从章节练习到限时挑战](showcase/cover.svg)](https://delermanboy.github.io/yuantoushuihuo/)
+[![源头活水 · 系统解剖学 · 从章节练习到限时挑战](showcase/cover.jpg)](https://delermanboy.github.io/yuantoushuihuo/)
 
 # 源头活水
 
@@ -6,15 +6,19 @@
 
 **[↗ 在线体验](https://delermanboy.github.io/yuantoushuihuo/)**　 ·　 [界面预览](#界面预览)　 ·　 [本地运行](#本地运行)
 
-## 从这里开始
+## 给自己定一条通关路线
 
-第一次建议从「门派修炼」进入运动系统，做完一组题后回看错题。熟悉各章后，可以试试「生死试炼」的连续答题挑战。
+**按章练习 → 回看错题 → 混合挑战**
+
+「门派修炼」适合刚学完一个系统的阶段。「破绽复盘」集中练习答错的题。「生死试炼」则把复习变成连续答题挑战。
 
 ## 界面预览
 
 | 章节地图 | 训练首页 |
 | :---: | :---: |
 | [![章节地图](showcase/detail.jpg)](showcase/detail.jpg) | [![训练首页](showcase/home.jpg)](showcase/home.jpg) |
+
+<sub>封面为主题插画，仅作视觉展示。上方两图为项目界面截图。</sub>
 
 ## 本地运行
 
